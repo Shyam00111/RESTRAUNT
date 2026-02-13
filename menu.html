@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Maharaja Restaurant | Authentic Indian Cuisine</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- ==================== NAVBAR / NAVIGATION ==================== -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+        <div class="container-fluid">
+            <!-- Logo -->
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <i class="fas fa-utensils me-2 text-warning"></i>
+                <span class="fw-bold fs-5">MAHARAJA</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#about">About</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" id="menuDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Menu
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="menuDropdown">
+                            <li><a class="dropdown-item active" href="menu.html">Full Menu</a></li>
+                            <li><a class="dropdown-item" href="#appetizers">Appetizers</a></li>
+                            <li><a class="dropdown-item" href="#mains">Main Courses</a></li>
+                            <li><a class="dropdown-item" href="#breads">Breads</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#desserts">Desserts</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#reservations">Reservations</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="celebrities.html">Celebrity Visits</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="orders.html">Online Orders</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==================== PAGE TITLE SECTION ==================== -->
+    <section class="py-5 bg-dark text-white">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h1 class="display-4 fw-bold mb-3">Our Complete Menu</h1>
+                    <p class="lead">Discover our authentic Indian culinary delights crafted with finest ingredients</p>
+                </div>
+                <div class="col-lg-4 text-center">
+                    <i class="fas fa-utensils text-warning" style="font-size: 4rem;"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== APPETIZERS SECTION ==================== -->
+    <section id="appetizers" class="py-5 bg-white">
+        <div class="container">
+            <h2 class="display-5 fw-bold mb-5 text-center">Appetizers & Starters</h2>
+            <div class="row g-4">
+                <!-- Menu Item 1 -->
+                <div class="col-lg-6 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm menu-card">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title fw-bold">Samosa (3 pcs)</h5>
+                                <span class="badge bg-danger">₹180</span>
+                            </div>
+                            <p class="card-text text-muted">Crispy pastry pockets filled with spiced potatoes and peas</p>
+                            <div class="d-flex gap-2 mt-3">
+                                <button class="btn btn-sm btn-outline-danger"><i class="fas fa-plus me-1"></i>Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 2 -->
+                <div class="col-lg-6 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm menu-card">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title fw-bold">Onion Bhajia</h5>
+                                <span class="badge bg-danger">₹150</span>
+                            </div>
+                            <p class="card-text text-muted">Deep-fried onion fritters with gram flour and spices</p>
+                            <div class="d-flex gap-2 mt-3">
+                                <button class="btn btn-sm btn-outline-danger"><i class="fas fa-plus me-1"></i>Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 3 -->
+                <div class="col-lg-6 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm menu-card">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title fw-bold">Chicken Tikka</h5>
+                                <span class="badge bg-danger">₹280</span>
+                            </div>
+                            <p class="card-text text-muted">Marinated chicken pieces grilled to perfection</p>
+                            <div class="d-flex gap-2 mt-3">
+                                <button class="btn btn-sm btn-outline-danger"><i class="fas fa-plus me-1"></i>Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 4 -->
+                <div class="col-lg-6 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm menu-card">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title fw-bold">Paneer Pakora</h5>
+                                <span class="badge bg-danger">₹220</span>
+                            </div>
+                            <p class="card-text text-muted">Cottage cheese fritters fried in gram flour batter</p>
+                            <div class="d-flex gap-2 mt-3">
+                                <button class="btn btn-sm btn-outline-danger"><i class="fas fa-plus me-1"></i>Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== MAIN COURSES SECTION ==================== -->
+    <section id="mains" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="display-5 fw-bold mb-5 text-center">Main Courses</h2>
+            <div class="row g-4">
+                <!-- Menu Item 1 -->
+                <div class="col-lg-6 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm menu-card">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title fw-bold">Butter Chicken</h5>
+                                <span class="badge bg-danger">₹350</span>
+                            </div>
+                            <p class="card-text text-muted">Tender chicken in creamy tomato sauce with butter</p>
+                            <div class="d-flex gap-2 mt-3">
+                                <button class="btn btn-sm btn-outline-danger"><i class="fas fa-plus me-1"></i>Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 2 -->
+                <div class="col-lg-6 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm menu-card">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title fw-bold">Paneer Tikka Masala</h5>
+                                <span class="badge bg-danger">₹320</span>
+                            </div>
+                            <p class="card-text text-muted">Grilled paneer in spiced tomato cream gravy</p>
+                            <div class="d-flex gap-2 mt-3">
+                                <button class="btn btn-sm btn-outline-danger"><i class="fas fa-plus me-1"></i>Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 3 -->
+                <div class="col-lg-6 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm menu-card">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title fw-bold">Biryani (Chicken)</h5>
+                                <span class="badge bg-danger">₹380</span>
+                            </div>
+                            <p class="card-text text-muted">Fragrant basmati rice cooked with tender chicken</p>
+                            <div class="d-flex gap-2 mt-3">
+                                <button class="btn btn-sm btn-outline-danger"><i class="fas fa-plus me-1"></i>Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 4 -->
+                <div class="col-lg-6 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm menu-card">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title fw-bold">Lamb Rogan Josh</h5>
+                                <span class="badge bg-danger">₹420</span>
+                            </div>
+                            <p class="card-text text-muted">Tender lamb in aromatic tomato and yogurt sauce</p>
+                            <div class="d-flex gap-2 mt-3">
+                                <button class="btn btn-sm btn-outline-danger"><i class="fas fa-plus me-1"></i>Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 5 -->
+                <div class="col-lg-6 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm menu-card">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title fw-bold">Chana Masala</h5>
+                                <span class="badge bg-danger">₹280</span>
+                            </div>
+                            <p class="card-text text-muted">Chickpeas in tangy and spicy tomato sauce</p>
+                            <div class="d-flex gap-2 mt-3">
+                                <button class="btn btn-sm btn-outline-danger"><i class="fas fa-plus me-1"></i>Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 6 -->
+                <div class="col-lg-6 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm menu-card">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title fw-bold">Tandoori Fish</h5>
+                                <span class="badge bg-danger">₹450</span>
+                            </div>
+                            <p class="card-text text-muted">Fresh fish marinated and grilled in tandoor</p>
+                            <div class="d-flex gap-2 mt-3">
+                                <button class="btn btn-sm btn-outline-danger"><i class="fas fa-plus me-1"></i>Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== BREADS SECTION ==================== -->
+    <section id="breads" class="py-5 bg-white">
+        <div class="container">
+            <h2 class="display-5 fw-bold mb-5 text-center">Breads & Roti</h2>
+            <div class="row g-4">
+                <!-- Menu Item 1 -->
+                <div class="col-lg-6 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm menu-card">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title fw-bold">Naan</h5>
+                                <span class="badge bg-danger">₹60</span>
+                            </div>
+                            <p class="card-text text-muted">Soft, fluffy Indian bread cooked in tandoor</p>
+                            <div class="d-flex gap-2 mt-3">
+                                <button class="btn btn-sm btn-outline-danger"><i class="fas fa-plus me-1"></i>Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 2 -->
+                <div class="col-lg-6 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm menu-card">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title fw-bold">Garlic Naan</h5>
+                                <span class="badge bg-danger">₹80</span>
+                            </div>
+                            <p class="card-text text-muted">Naan infused with garlic and herbs</p>
+                            <div class="d-flex gap-2 mt-3">
+                                <button class="btn btn-sm btn-outline-danger"><i class="fas fa-plus me-1"></i>Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 3 -->
+                <div class="col-lg-6 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm menu-card">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title fw-bold">Roti</h5>
+                                <span class="badge bg-danger">₹40</span>
+                            </div>
+                            <p class="card-text text-muted">Traditional whole wheat Indian bread</p>
+                            <div class="d-flex gap-2 mt-3">
+                                <button class="btn btn-sm btn-outline-danger"><i class="fas fa-plus me-1"></i>Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 4 -->
+                <div class="col-lg-6 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm menu-card">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title fw-bold">Kulcha (Paneer)</h5>
+                                <span class="badge bg-danger">₹100</span>
+                            </div>
+                            <p class="card-text text-muted">Bread stuffed with cottage cheese</p>
+                            <div class="d-flex gap-2 mt-3">
+                                <button class="btn btn-sm btn-outline-danger"><i class="fas fa-plus me-1"></i>Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== DESSERTS SECTION ==================== -->
+    <section id="desserts" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="display-5 fw-bold mb-5 text-center">Desserts & Sweets</h2>
+            <div class="row g-4">
+                <!-- Menu Item 1 -->
+                <div class="col-lg-6 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm menu-card">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title fw-bold">Gulab Jamun</h5>
+                                <span class="badge bg-danger">₹120</span>
+                            </div>
+                            <p class="card-text text-muted">Soft milk solids in sweet sugar syrup</p>
+                            <div class="d-flex gap-2 mt-3">
+                                <button class="btn btn-sm btn-outline-danger"><i class="fas fa-plus me-1"></i>Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 2 -->
+                <div class="col-lg-6 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm menu-card">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title fw-bold">Rasmalai</h5>
+                                <span class="badge bg-danger">₹150</span>
+                            </div>
+                            <p class="card-text text-muted">Soft cheese patties in cream and cardamom sauce</p>
+                            <div class="d-flex gap-2 mt-3">
+                                <button class="btn btn-sm btn-outline-danger"><i class="fas fa-plus me-1"></i>Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 3 -->
+                <div class="col-lg-6 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm menu-card">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title fw-bold">Kheer</h5>
+                                <span class="badge bg-danger">₹100</span>
+                            </div>
+                            <p class="card-text text-muted">Rice pudding with milk and dry fruits</p>
+                            <div class="d-flex gap-2 mt-3">
+                                <button class="btn btn-sm btn-outline-danger"><i class="fas fa-plus me-1"></i>Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Item 4 -->
+                <div class="col-lg-6 col-md-6">
+                    <div class="card h-100 border-0 shadow-sm menu-card">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <h5 class="card-title fw-bold">Mango Lassi</h5>
+                                <span class="badge bg-danger">₹90</span>
+                            </div>
+                            <p class="card-text text-muted">Chilled yogurt drink with fresh mango</p>
+                            <div class="d-flex gap-2 mt-3">
+                                <button class="btn btn-sm btn-outline-danger"><i class="fas fa-plus me-1"></i>Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-dark text-white py-5 border-top border-warning">
+        <div class="container">
+            <div class="row g-4 mb-4">
+                <!-- Column 1 -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="fw-bold mb-3">
+                        <i class="fas fa-utensils text-warning me-2"></i>MAHARAJA
+                    </h5>
+                    <p style="color: #d0d0d0;" class="small">Authentic Indian cuisine crafted with love and traditional recipes for an unforgettable dining experience.</p>
+                    <div class="d-flex gap-3 mt-3">
+                        <a href="#" class="text-white text-decoration-none">
+                            <i class="fab fa-facebook fs-5"></i>
+                        </a>
+                        <a href="#" class="text-white text-decoration-none">
+                            <i class="fab fa-twitter fs-5"></i>
+                        </a>
+                        <a href="#" class="text-white text-decoration-none">
+                            <i class="fab fa-instagram fs-5"></i>
+                        </a>
+                        <a href="#" class="text-white text-decoration-none">
+                            <i class="fab fa-linkedin fs-5"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="fw-bold mb-3 text-warning">Quick Links</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2">
+                            <a href="index.html" class="text-decoration-none" style="color: #d0d0d0;"><i class="fas fa-chevron-right me-2"></i>Home</a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="index.html#about" class="text-decoration-none" style="color: #d0d0d0;"><i class="fas fa-chevron-right me-2"></i>About Us</a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="menu.html" class="text-decoration-none" style="color: #d0d0d0;"><i class="fas fa-chevron-right me-2"></i>Full Menu</a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="index.html#reservations" class="text-decoration-none" style="color: #d0d0d0;"><i class="fas fa-chevron-right me-2"></i>Reservations</a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="index.html#location" class="text-decoration-none" style="color: #d0d0d0;"><i class="fas fa-chevron-right me-2"></i>Location</a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="orders.html" class="text-decoration-none" style="color: #d0d0d0;"><i class="fas fa-chevron-right me-2"></i>Online Orders</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="fw-bold mb-3 text-warning">Food Categories</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2">
+                            <a href="#appetizers" class="text-decoration-none" style="color: #d0d0d0;"><i class="fas fa-drumstick-bite me-2"></i>Appetizers</a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#mains" class="text-decoration-none" style="color: #d0d0d0;"><i class="fas fa-utensils me-2"></i>Main Courses</a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#breads" class="text-decoration-none" style="color: #d0d0d0;"><i class="fas fa-bread-slice me-2"></i>Breads & Roti</a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#desserts" class="text-decoration-none" style="color: #d0d0d0;"><i class="fas fa-ice-cream me-2"></i>Desserts</a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="celebrities.html" class="text-decoration-none" style="color: #d0d0d0;"><i class="fas fa-star me-2"></i>Celebrity Visits</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Column 4 -->
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="fw-bold mb-3 text-warning">Contact Info</h6>
+                    <p class="small mb-2" style="color: #d0d0d0;">
+                        <i class="fas fa-phone text-warning me-2"></i>
+                        <a href="tel:+919876543210" class="text-decoration-none" style="color: #d0d0d0;">+91 9876543210</a>
+                    </p>
+                    <p class="small mb-2" style="color: #d0d0d0;">
+                        <i class="fas fa-phone text-warning me-2"></i>
+                        <a href="tel:+919876543211" class="text-decoration-none" style="color: #d0d0d0;">+91 9876543211</a>
+                    </p>
+                    <p class="small mb-2" style="color: #d0d0d0;">
+                        <i class="fas fa-envelope text-warning me-2"></i>
+                        <a href="mailto:info@maharajarestaurant.com" class="text-decoration-none" style="color: #d0d0d0;">info@maharajarestaurant.com</a>
+                    </p>
+                    <p class="small mb-2" style="color: #d0d0d0;">
+                        <i class="fas fa-map-marker-alt text-warning me-2"></i>
+                        Royal Plaza, Connaught Place<br>
+                        <span class="ms-4">New Delhi - 110001, India</span>
+                    </p>
+                    <p class="small" style="color: #d0d0d0;">
+                        <i class="fas fa-clock text-warning me-2"></i>
+                        Mon-Thu: 11 AM - 11 PM<br>
+                        <span class="ms-4">Fri-Sat: 11 AM - 12 AM</span>
+                    </p>
+                </div>
+            </div>
+
+            <hr class="border-secondary my-4">
+
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    <p class="small mb-0" style="color: #d0d0d0;">&copy; 2024 Maharaja Restaurant. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <small style="color: #d0d0d0;">
+                        <a href="#" class="text-decoration-none" style="color: #d0d0d0;">Privacy Policy</a> | 
+                        <a href="#" class="text-decoration-none" style="color: #d0d0d0;">Terms & Conditions</a> | 
+                        <a href="#" class="text-decoration-none" style="color: #d0d0d0;">Disclaimer</a>
+                    </small>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" title="Go to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>

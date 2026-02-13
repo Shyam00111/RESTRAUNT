@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maharaja - Indian Restaurant | Authentic Indian Cuisine</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- ==================== NAVBAR / NAVIGATION ==================== -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+        <div class="container-fluid">
+            <!-- Logo -->
+            <a class="navbar-brand d-flex align-items-center" href="#home">
+                <i class="fas fa-utensils me-2 text-warning"></i>
+                <span class="fw-bold fs-5">MAHARAJA</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <!-- Menu Dropdown -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="menuDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Menu
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="menuDropdown">
+                            <li><a class="dropdown-item" href="menu.html">Full Menu</a></li>
+                            <li><a class="dropdown-item" href="#appetizers">Appetizers</a></li>
+                            <li><a class="dropdown-item" href="#mains">Main Courses</a></li>
+                            <li><a class="dropdown-item" href="#breads">Breads</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#desserts">Desserts</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#reservations">Reservations</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="celebrities.html">Celebrity Visits</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="orders.html">Online Orders</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO SECTION WITH BACKGROUND ==================== -->
+    <header id="home" class="hero-section d-flex align-items-center justify-content-center text-white">
+        <div class="hero-overlay"></div>
+        <div class="container position-relative z-2">
+            <div class="row align-items-center">
+                <!-- Text Content -->
+                <div class="col-lg-6 text-lg-start text-center mb-4 mb-lg-0">
+                    <h1 class="display-3 fw-bold mb-3 animate-title">Welcome to MAHARAJA</h1>
+                    <p class="lead mb-4">Experience Authentic Indian Flavors & Culinary Excellence</p>
+                    <a href="#reservations" class="btn btn-warning btn-lg fw-bold">
+                        <i class="fas fa-calendar-alt me-2"></i>Book a Table
+                    </a>
+                </div>
+                
+                <!-- Hero Image -->
+                <div class="col-lg-6">
+                    <div class="hero-image-container">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600&h=500&fit=crop" 
+                             alt="Maharaja Restaurant Signature Dish" class="img-fluid rounded-3 shadow-lg animate-image">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section id="about" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <img src="int.jpg" 
+                         alt="Indian Restaurant Interior" class="img-fluid rounded-3 shadow">
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="display-5 fw-bold mb-4">About Our Restaurant</h2>
+                    <p class="fs-5 mb-3">
+                        <i class="fas fa-star text-warning"></i>
+                        At Maharaja, we bring the rich and diverse flavors of Indian cuisine to your table. 
+                        With over 20 years of culinary excellence, our chefs craft authentic dishes using 
+                        traditional recipes and the finest ingredients.
+                    </p>
+                    <p class="fs-5 mb-3">
+                        <i class="fas fa-heart text-danger"></i>
+                        Our commitment is to provide an unforgettable dining experience with exceptional service, 
+                        warm hospitality, and food that touches the soul.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3 mt-4">
+                        <div class="badge bg-success p-3 fs-6">
+                            <i class="fas fa-check-circle me-2"></i>Authentic Recipes
+                        </div>
+                        <div class="badge bg-info p-3 fs-6">
+                            <i class="fas fa-leaf me-2"></i>Fresh Ingredients
+                        </div>
+                        <div class="badge bg-danger p-3 fs-6">
+                            <i class="fas fa-fire me-2"></i>Expert Chefs
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FEATURED DISHES - BOOTSTRAP GRID ==================== -->
+    <section id="menu" class="py-5 bg-white">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">Our Signature Dishes</h2>
+                <p class="lead text-muted">Handpicked favorites from our extensive menu</p>
+                <div class="w-25 mx-auto border-top border-warning border-3"></div>
+            </div>
+
+            <!-- Bootstrap Grid Layout -->
+            <div class="row g-4">
+                <!-- Dish 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card border-0 shadow-lg h-100 dish-card">
+                        <img src="butter-chicken-ac2ff98.jpg" 
+                             alt="Butter Chicken" class="card-img-top img-fluid">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Butter Chicken</h5>
+                            <p class="card-text text-muted">Tender chicken in a rich, creamy tomato sauce with aromatic spices.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge bg-warning text-dark">₹450</span>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star-half text-warning"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dish 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card border-0 shadow-lg h-100 dish-card">
+                        <img src="Hyderabadi-Veg-Biryani-H1.webp" 
+                             alt="Biryani" class="card-img-top img-fluid">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Hyderabadi Biryani</h5>
+                            <p class="card-text text-muted">Fragrant rice cooked with succulent meat and exotic spices.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge bg-warning text-dark">₹550</span>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dish 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card border-0 shadow-lg h-100 dish-card">
+                        <img src="images.jpg" 
+                             alt="Samosas" class="card-img-top img-fluid">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Samosas (4 pcs)</h5>
+                            <p class="card-text text-muted">Crispy triangular pastries filled with spiced potato and peas.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge bg-warning text-dark">₹180</span>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star-half text-warning"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dish 4 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card border-0 shadow-lg h-100 dish-card">
+                        <img src="garlic.jpg" 
+                             alt="Naan" class="card-img-top img-fluid">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Garlic Naan</h5>
+                            <p class="card-text text-muted">Soft, fluffy bread baked in tandoor with fresh garlic and butter.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge bg-warning text-dark">₹120</span>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dish 5 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card border-0 shadow-lg h-100 dish-card">
+                        <img src="panner.jpg" 
+                             alt="Paneer Tikka" class="card-img-top img-fluid">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Paneer Tikka</h5>
+                            <p class="card-text text-muted">Marinated cottage cheese cubes grilled to perfection with spices.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge bg-warning text-dark">₹380</span>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dish 6 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card border-0 shadow-lg h-100 dish-card">
+                        <img src="gulab.jpg" 
+                             alt="Gulab Jamun" class="card-img-top img-fluid">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Gulab Jamun</h5>
+                            <p class="card-text text-muted">Sweet milk dumplings soaked in fragrant rose syrup.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge bg-warning text-dark">₹150</span>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star-half text-warning"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== MENU TABLE SECTION ==================== -->
+    <section id="appetizers" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="display-5 fw-bold mb-5 text-center">Complete Menu</h2>
+            
+            <div class="row g-4">
+                <!-- Appetizers Table -->
+                <div class="col-lg-6">
+                    <h4 class="mb-3 text-warning"><i class="fas fa-fire me-2"></i>Appetizers</h4>
+                    <div class="table-responsive">
+                        <table class="table table-hover border">
+                            <thead class="table-dark">
+                                <tr>
+                                    <th>Dish</th>
+                                    <th>Price</th>
+                                    <th>Spice Level</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Samosa</strong></td>
+                                    <td>₹180</td>
+                                    <td><span class="badge bg-warning">Medium</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Paneer Tikka</strong></td>
+                                    <td>₹380</td>
+                                    <td><span class="badge bg-danger">Hot</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Spring Rolls</strong></td>
+                                    <td>₹250</td>
+                                    <td><span class="badge bg-success">Mild</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Chicken 65</strong></td>
+                                    <td>₹320</td>
+                                    <td><span class="badge bg-danger">Very Hot</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Mains Table -->
+                <div class="col-lg-6">
+                    <h4 class="mb-3 text-warning"><i class="fas fa-utensils me-2"></i>Main Courses</h4>
+                    <div class="table-responsive">
+                        <table class="table table-hover border">
+                            <thead class="table-dark">
+                                <tr>
+                                    <th>Dish</th>
+                                    <th>Price</th>
+                                    <th>Veg/Non-Veg</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Butter Chicken</strong></td>
+                                    <td>₹450</td>
+                                    <td><span class="badge bg-info">Non-Veg</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Hyderabadi Biryani</strong></td>
+                                    <td>₹550</td>
+                                    <td><span class="badge bg-info">Non-Veg</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Paneer Butter Masala</strong></td>
+                                    <td>₹420</td>
+                                    <td><span class="badge bg-success">Veg</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Tandoori Chicken</strong></td>
+                                    <td>₹520</td>
+                                    <td><span class="badge bg-info">Non-Veg</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== TESTIMONIALS WITH PARALLAX ==================== -->
+    <section class="testimonials-section py-5" style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1504674900967-ab414de8bbb1?w=1200&fit=crop') center/cover fixed;">
+        <div class="container">
+            <h2 class="display-5 fw-bold text-white mb-5 text-center">What Our Guests Say</h2>
+            
+            <div class="row g-4">
+                <!-- Testimonial 1 -->
+                <div class="col-lg-4">
+                    <div class="card bg-white rounded-3 shadow">
+                        <div class="card-body">
+                            <div class="mb-3">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                            </div>
+                            <p class="card-text text-muted">"The food is absolutely delicious! Authentic flavors and excellent service. Highly recommend Maharaja!"</p>
+                            <h6 class="card-title fw-bold">Rajesh Kumar</h6>
+                            <small class="text-muted">Delhi</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="col-lg-4">
+                    <div class="card bg-white rounded-3 shadow">
+                        <div class="card-body">
+                            <div class="mb-3">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                            </div>
+                            <p class="card-text text-muted">"Best biryani I've ever had. The ambiance is wonderful and staff is very friendly. Perfect for celebrations!"</p>
+                            <h6 class="card-title fw-bold">Priya Sharma</h6>
+                            <small class="text-muted">Mumbai</small>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="col-lg-4">
+                    <div class="card bg-white rounded-3 shadow">
+                        <div class="card-body">
+                            <div class="mb-3">
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star text-warning"></i>
+                                <i class="fas fa-star-half text-warning"></i>
+                            </div>
+                            <p class="card-text text-muted">"Great atmosphere, wonderful food, and impeccable service. Came back three times already. Will definitely visit again!"</p>
+                            <h6 class="card-title fw-bold">Vikram Patel</h6>
+                            <small class="text-muted">Bangalore</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== RESERVATION FORM SECTION ==================== -->
+    <section id="reservations" class="py-5 bg-white">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <img src="amb.jpg" 
+                         alt="Restaurant Ambiance" class="img-fluid rounded-3 shadow">
+                </div>
+
+                <div class="col-lg-6 ps-lg-4">
+                    <h2 class="display-5 fw-bold mb-4">Book Your Table</h2>
+                    <p class="lead mb-4">Reserve your spot for an unforgettable dining experience</p>
+
+                    <!-- Form with Validations -->
+                    <form id="reservationForm" class="needs-validation" novalidate>
+                        <div class="mb-3">
+                            <label for="fullname" class="form-label fw-bold">Full Name</label>
+                            <input type="text" class="form-control form-control-lg" id="fullname" 
+                                   placeholder="Enter your full name" required>
+                            <div class="invalid-feedback">
+                                <i class="fas fa-exclamation-circle me-2"></i>Please enter your full name.
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="email" class="form-label fw-bold">Email Address</label>
+                            <input type="email" class="form-control form-control-lg" id="email" 
+                                   placeholder="your.email@example.com" required>
+                            <div class="invalid-feedback">
+                                <i class="fas fa-exclamation-circle me-2"></i>Please enter a valid email address.
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="phone" class="form-label fw-bold">Phone Number</label>
+                            <input type="tel" class="form-control form-control-lg" id="phone" 
+                                   placeholder="Enter your phone number" pattern="[0-9]{10}" required>
+                            <div class="invalid-feedback">
+                                <i class="fas fa-exclamation-circle me-2"></i>Please enter a valid 10-digit phone number.
+                            </div>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="date" class="form-label fw-bold">Reservation Date</label>
+                                <input type="date" class="form-control form-control-lg" id="date" required>
+                                <div class="invalid-feedback">
+                                    <i class="fas fa-exclamation-circle me-2"></i>Please select a date.
+                                </div>
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+                                <label for="time" class="form-label fw-bold">Reservation Time</label>
+                                <input type="time" class="form-control form-control-lg" id="time" required>
+                                <div class="invalid-feedback">
+                                    <i class="fas fa-exclamation-circle me-2"></i>Please select a time.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="guests" class="form-label fw-bold">Number of Guests</label>
+                            <select class="form-select form-select-lg" id="guests" required>
+                                <option value="">Select number of guests</option>
+                                <option value="1">1 Guest</option>
+                                <option value="2">2 Guests</option>
+                                <option value="3">3 Guests</option>
+                                <option value="4">4 Guests</option>
+                                <option value="5">5 Guests</option>
+                                <option value="6">6 Guests</option>
+                                <option value="7">7 Guests</option>
+                                <option value="8">8+ Guests</option>
+                            </select>
+                            <div class="invalid-feedback">
+                                <i class="fas fa-exclamation-circle me-2"></i>Please select number of guests.
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="occasion" class="form-label fw-bold">Occasion (Optional)</label>
+                            <input type="text" class="form-control form-control-lg" id="occasion" 
+                                   placeholder="e.g., Birthday, Anniversary">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="message" class="form-label fw-bold">Special Requests</label>
+                            <textarea class="form-control form-control-lg" id="message" rows="3" 
+                                      placeholder="Any special dietary requirements or requests?"></textarea>
+                        </div>
+
+                        <div class="form-check mb-3">
+                            <input class="form-check-input" type="checkbox" id="agreeTerms" required>
+                            <label class="form-check-label" for="agreeTerms">
+                                I agree to the <a href="#" class="text-warning">terms and conditions</a>
+                            </label>
+                            <div class="invalid-feedback">
+                                <i class="fas fa-exclamation-circle me-2"></i>You must agree to the terms.
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-warning btn-lg fw-bold w-100">
+                            <i class="fas fa-check-circle me-2"></i>Confirm Reservation
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== GOOGLE MAP SECTION ==================== -->
+    <section id="location" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="display-5 fw-bold mb-5 text-center">Visit Us</h2>
+            
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="map-container rounded-3 overflow-hidden shadow-lg">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3502.5688471333377!2d77.19910307346435!3d28.544594675240636!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce3f8e5f5f5f5%3A0x5f5f5f5f5f5f5f5f!2sConnaught%20Place%2C%20New%20Delhi%2C%20Delhi!5e0!3m2!1sen!2sin!4v1000000000000" 
+                                width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <h3 class="mb-4 fw-bold">Our Location</h3>
+                    
+                    <div class="list-group list-group-flush border-0">
+                        <div class="list-group-item border-0 px-0 py-3">
+                            <h5 class="mb-2">
+                                <i class="fas fa-map-marker-alt text-danger me-2"></i>Address
+                            </h5>
+                            <p class="text-muted">Maharaja Restaurant<br>
+                            Royal Plaza, Connaught Place<br>
+                            New Delhi - 110001, India</p>
+                        </div>
+
+                        <div class="list-group-item border-0 px-0 py-3">
+                            <h5 class="mb-2">
+                                <i class="fas fa-phone text-success me-2"></i>Phone
+                            </h5>
+                            <p class="text-muted">
+                                <a href="tel:+919876543210" class="text-decoration-none">+91 9876543210</a><br>
+                                <a href="tel:+919876543211" class="text-decoration-none">+91 9876543211</a>
+                            </p>
+                        </div>
+
+                        <div class="list-group-item border-0 px-0 py-3">
+                            <h5 class="mb-2">
+                                <i class="fas fa-clock text-warning me-2"></i>Hours
+                            </h5>
+                            <p class="text-muted">Monday - Thursday: 11:00 AM - 11:00 PM<br>
+                            Friday - Saturday: 11:00 AM - 12:00 AM<br>
+                            Sunday: 12:00 PM - 11:00 PM</p>
+                        </div>
+
+                        <div class="list-group-item border-0 px-0 py-3">
+                            <h5 class="mb-2">
+                                <i class="fas fa-envelope text-primary me-2"></i>Email
+                            </h5>
+                            <p class="text-muted">
+                                <a href="mailto:info@maharajarestaurant.com" class="text-decoration-none">info@maharajarestaurant.com</a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="mt-4 p-4 bg-warning bg-opacity-10 rounded-3 border border-warning">
+                        <p class="mb-0">
+                            <i class="fas fa-info-circle text-warning me-2"></i>
+                            <strong>Special Offer:</strong> Get 20% off on your first order with code "MAHARAJA20"
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== VIDEO SECTION ==================== -->
+    <section id="video" class="py-5 bg-dark text-white">
+        <div class="container">
+            <h2 class="display-5 fw-bold mb-5 text-center">Experience Maharaja</h2>
+            
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="ratio ratio-16x9 rounded-3 overflow-hidden shadow-lg">
+                        <iframe src="https://www.youtube.com/embed/N8XBGuHrzro" 
+                                title="Maharaja Restaurant Experience" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                    <p class="text-center mt-4 text-muted">Watch our restaurant tour and sample dishes from our premium menu</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-dark text-white py-5 border-top border-warning">
+        <div class="container">
+            <div class="row g-4 mb-4">
+                <!-- Column 1 -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="fw-bold mb-3">
+                        <i class="fas fa-utensils text-warning me-2"></i>MAHARAJA
+                    </h5>
+                    <p class="small" style="color: #d0d0d0;">Authentic Indian cuisine crafted with love and traditional recipes for an unforgettable dining experience.</p>
+                    <div class="d-flex gap-3 mt-3">
+                        <a href="#" class="text-white text-decoration-none">
+                            <i class="fab fa-facebook fs-5"></i>
+                        </a>
+                        <a href="#" class="text-white text-decoration-none">
+                            <i class="fab fa-twitter fs-5"></i>
+                        </a>
+                        <a href="#" class="text-white text-decoration-none">
+                            <i class="fab fa-instagram fs-5"></i>
+                        </a>
+                        <a href="#" class="text-white text-decoration-none">
+                            <i class="fab fa-linkedin fs-5"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="fw-bold mb-3 text-warning">Quick Links</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2">
+                            <a href="#home" class="text-decoration-none" style="color: #d0d0d0;"><i class="fas fa-chevron-right me-2"></i>Home</a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#about" class="text-decoration-none" style="color: #d0d0d0;"><i class="fas fa-chevron-right me-2"></i>About Us</a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#menu" class="text-decoration-none" style="color: #d0d0d0;"><i class="fas fa-chevron-right me-2"></i>Menu</a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#reservations" class="text-decoration-none" style="color: #d0d0d0;"><i class="fas fa-chevron-right me-2"></i>Reservations</a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#location" class="text-decoration-none" style="color: #d0d0d0;"><i class="fas fa-chevron-right me-2"></i>Location</a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#video" class="text-decoration-none" style="color: #d0d0d0;"><i class="fas fa-chevron-right me-2"></i>Video Tour</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="fw-bold mb-3 text-warning">Food Categories</h6>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2">
+                            <a href="#appetizers" class="text-decoration-none" style="color: #d0d0d0;"><i class="fas fa-drumstick-bite me-2"></i>Appetizers</a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#mains" class="text-decoration-none" style="color: #d0d0d0;"><i class="fas fa-utensils me-2"></i>Main Courses</a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#breads" class="text-decoration-none" style="color: #d0d0d0;"><i class="fas fa-bread-slice me-2"></i>Breads & Roti</a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#desserts" class="text-decoration-none" style="color: #d0d0d0;"><i class="fas fa-ice-cream me-2"></i>Desserts</a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#beverages" class="text-decoration-none" style="color: #d0d0d0;"><i class="fas fa-glass-water me-2"></i>Beverages</a>
+                        </li>
+                        <li class="mb-2">
+                            <a href="#special" class="text-decoration-none" style="color: #d0d0d0;"><i class="fas fa-star me-2"></i>Chef's Specials</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Column 4 -->
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="fw-bold mb-3 text-warning">Contact Info</h6>
+                    <p class="small mb-2" style="color: #d0d0d0;">
+                        <i class="fas fa-phone text-warning me-2"></i>
+                        <a href="tel:+919876543210" class="text-decoration-none" style="color: #d0d0d0;">+91 9876543210</a>
+                    </p>
+                    <p class="small mb-2" style="color: #d0d0d0;">
+                        <i class="fas fa-phone text-warning me-2"></i>
+                        <a href="tel:+919876543211" class="text-decoration-none" style="color: #d0d0d0;">+91 9876543211</a>
+                    </p>
+                    <p class="small mb-2" style="color: #d0d0d0;">
+                        <i class="fas fa-envelope text-warning me-2"></i>
+                        <a href="mailto:info@maharajarestaurant.com" class="text-decoration-none" style="color: #d0d0d0;">info@maharajarestaurant.com</a>
+                    </p>
+                    <p class="small mb-2" style="color: #d0d0d0;">
+                        <i class="fas fa-map-marker-alt text-warning me-2"></i>
+                        Royal Plaza, Connaught Place<br>
+                        <span class="ms-4">New Delhi - 110001, India</span>
+                    </p>
+                    <p class="small" style="color: #d0d0d0;">
+                        <i class="fas fa-clock text-warning me-2"></i>
+                        Mon-Thu: 11 AM - 11 PM<br>
+                        <span class="ms-4">Fri-Sat: 11 AM - 12 AM</span>
+                    </p>
+                </div>
+            </div>
+
+            <hr class="border-secondary my-4">
+
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    <p class="small mb-0" style="color: #d0d0d0;">&copy; 2024 Maharaja Restaurant. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <small style="color: #d0d0d0;">
+                        <a href="#" class="text-decoration-none" style="color: #d0d0d0;">Privacy Policy</a> | 
+                        <a href="#" class="text-decoration-none" style="color: #d0d0d0;">Terms & Conditions</a> | 
+                        <a href="#" class="text-decoration-none" style="color: #d0d0d0;">Disclaimer</a>
+                    </small>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" title="Go to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
++
